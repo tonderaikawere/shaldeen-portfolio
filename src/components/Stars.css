@@ -1,0 +1,38 @@
+.stars-wrapper {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.star-group {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.star-layer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  background: transparent;
+}
+
+@keyframes driftUp {
+  from { transform: translateY(0); }
+  to { transform: translateY(-2500px); }
+}
+
+.star-small-group { animation: driftUp 100s linear infinite; }
+.star-medium-group { animation: driftUp 150s linear infinite; }
+.star-large-group { animation: driftUp 200s linear infinite; }
+
+.star-small { width: 1.5px; height: 1.5px; border-radius: 50%; opacity: 0.5; }
+.star-medium { width: 2.5px; height: 2.5px; border-radius: 50%; opacity: 0.8; }
+.star-large { width: 4px; height: 4px; border-radius: 50%; opacity: 1; }
